@@ -1,0 +1,39 @@
+## 🏠 [Home](Home)
+
+## 🏢 Business & Strategy
+- [Business Plan](Business-Plan)
+- [MVP Definition](Mvp-Definition)
+- [Executive Brief](Executive-Brief)
+- [Branding Guide](Branding-Guide)
+- [AI Team Strategy](Ai-Team-Strategy)
+- [Development Roadmap](Development-Roadmap)
+
+## 🔧 Technical Specs
+- [Backend Spec](Backend-Spec)
+- [Frontend Spec](Frontend-Spec)
+- [Infrastructure Spec](Infrastructure-Spec)
+
+## 🎮 Game Design
+- [Gameplay Spec](Gameplay-Spec)
+- [Game Worldview](Game-Worldview)
+- [UX Guide](Ux-Guide)
+
+## 🚀 Operations
+- [Operations Roadmap](Operations-Roadmap)
+- [Mystery Campaign](Mystery-Campaign)
+- [Genesis Operations](Genesis-Operations)
+- [Live Ops Playbook](Live-Ops-Playbook)
+
+## 🤖 AI Guides
+- [Backend AI Guide](Backend-Ai-Guide)
+- [Frontend AI Guide](Frontend-Ai-Guide)
+- [Contributing Guide](Contributing-Guide)
+
+---
+
+## 🔗 Quick Links
+- 📊 [Project Board](https://github.com/orgs/ore-protocol/projects/1)
+- 🏗️ [Main Code](https://github.com/ore-protocol/ore-platform)
+- 💬 Discord (Coming Soon)
+
+*"Between the zeros and ones"*
