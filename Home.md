@@ -46,27 +46,27 @@ _"0과 1 사이에 무한한 가능성이 존재합니다."_
 - [MVP Definition](MVP-Definition) - MVP 범위 및 성공 기준
 - [Executive Brief](Executive-Brief) - 투자자용 1페이지 요약
 - [Branding Guide](Branding-Guide) - 플랫폼 브랜드 정체성
-- [AI-Native Team Strategy](AI-Native-Team-Strategy) - AI 기반 개발 전략
+- [AI-Native Team Strategy](AI-Team-Strategy) - AI 기반 개발 전략
 - [Development Roadmap](Development-Roadmap) - 16주 개발 일정
 
 ### 🔧 Technical Architecture
 
-- [Backend Architecture](Backend-Architecture) - Rust + Go 마이크로서비스
-- [Frontend Architecture](Frontend-Architecture) - Unity AR 클라이언트
-- [Infrastructure Design](Infrastructure-Design) - AWS 하이브리드 클라우드
+- [Backend Architecture](Backend-Spec) - Rust + Go 마이크로서비스
+- [Frontend Architecture](Frontend-Spec) - Unity AR 클라이언트
+- [Infrastructure Design](Infrastructure-Spec) - AWS 하이브리드 클라우드
 
 ### 🎮 Game Design
 
-- [Gameplay Specification](Gameplay-Specification) - 핵심 게임 메커니즘
+- [Gameplay Specification](Game-Play-Spec) - 핵심 게임 메커니즘
 - [Game Worldview](Game-Worldview) - Reality Layer 스토리
-- [UX Design Guide](UX-Design-Guide) - 사용자 경험 철학
+- [UX Design Guide](UX-Guide) - 사용자 경험 철학
 
 ### 🚀 Operations
 
 - [Operations Roadmap](Operations-Roadmap) - 마케팅 및 운영 일정
 - [Mystery Campaign](Mystery-Campaign) - 바이럴 마케팅 전략
-- [Genesis 1000 Operations](Genesis-1000-Operations) - 초기 커뮤니티 구축
-- [Live Operations Playbook](Live-Operations-Playbook) - 출시 후 운영
+- [Genesis 1000 Operations](Genesis-Operations) - 초기 커뮤니티 구축
+- [Live Operations Playbook](Live-Ops-Playbook) - 출시 후 운영
 
 ### 🤖 AI Development Guides
 
