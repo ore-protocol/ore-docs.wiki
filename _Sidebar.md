@@ -27,7 +27,7 @@
 ## 🤖 AI Guides
 - [Backend AI Guide](Backend-Ai-Guide)
 - [Frontend AI Guide](Frontend-Ai-Guide)
-- [Contributing Guide](Contributing-Guide)
+- [Infrastructure AI Guide](Infrastructure-Ai-Guide)
 
 ---
 

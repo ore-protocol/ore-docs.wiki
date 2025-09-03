@@ -70,9 +70,9 @@ _"0과 1 사이에 무한한 가능성이 존재합니다."_
 
 ### 🤖 AI Development Guides
 
-- [Backend AI Guide](Backend-AI-Guide) - Claude Code 활용 백엔드 개발
-- [Frontend AI Guide](Frontend-AI-Guide) - AI 지원 Unity 개발
-- [Contributing Guide](Contributing-Guide) - 문서 작성 표준
+- [Backend AI Guide](Backend-Ai-Guide) - Claude Code 활용 백엔드 개발
+- [Frontend AI Guide](Frontend-Ai-Guide) - AI 지원 Unity 개발
+- [Infrastructure AI Guide](Infrastructure-Ai-Guide) - Claude Code 활용 인프라 개
 
 ---
 
