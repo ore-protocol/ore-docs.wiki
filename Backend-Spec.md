@@ -403,6 +403,7 @@ Unity 로컬 캐싱:
 ### 4.0 Rust Coding Standards
 
 **Module Organization:**
+
 ```rust
 // ✅ Explicit module declarations only
 pub mod game;
@@ -417,24 +418,27 @@ use crate::models::player::PlayerState;
 ```
 
 **Import Conventions:**
+
 - Always use explicit imports: `use crate::services::game::GameService`
 - No re-exports in `mod.rs` files to maintain clear dependency tracking
 - Prefer explicit over implicit to improve AI code analysis and maintainability
 
 **Error Handling:**
+
 ```rust
 // ✅ Use thiserror for domain-specific errors
 #[derive(Debug, thiserror::Error)]
 pub enum GameError {
     #[error("Database operation failed: {0}")]
     Database(#[from] sqlx::Error),
-    
+
     #[error("Invalid coin collection: {reason}")]
     InvalidCollection { reason: String },
 }
 ```
 
 **Async Patterns:**
+
 ```rust
 // ✅ Use Result<T> for all fallible operations
 pub async fn collect_coin(&self, cmd: CollectCoinCommand) -> Result<CollectResult, GameError> {
